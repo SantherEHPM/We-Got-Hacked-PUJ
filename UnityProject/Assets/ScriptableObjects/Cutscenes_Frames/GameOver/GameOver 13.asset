@@ -14,6 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Sprite: {fileID: 21300000, guid: 9bb2e61c355b1be469bb04762d406fb2, type: 3}
   TextStatus:
-    Text: "Afinal, sempre existe a possibilidade de apertar alguns bot\xF5es e tentar
-      novamente. \xC0s vezes at\xE9, literalmente."
+    Text: "Al fin y al cabo, siempre existe la posibilidad de presionar algunos botones y volver
+      a intentar. A veces incluso, literalmente."
   IsEndFrame: 0

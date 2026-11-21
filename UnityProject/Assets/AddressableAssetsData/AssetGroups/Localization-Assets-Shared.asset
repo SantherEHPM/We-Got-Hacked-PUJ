@@ -14,18 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
   m_GroupName: Localization-Assets-Shared
   m_GUID: cddee3e6153f2586ea6028c6cfa1d4b8
-  m_SerializeEntries:
-  - m_GUID: 3610f2ea8a6eb5bddbd97362fc242dde
-    m_Address: Assets/Resources/Localizations/MenuTables/MenuStringTable Shared Data.asset
-    m_ReadOnly: 1
-    m_SerializedLabels: []
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: b8d641c57fc4f4b7694a95ea229122c1
-    m_Address: Assets/Resources/Localizations/GameOverTable/GameOverTable Shared
-      Data.asset
-    m_ReadOnly: 1
-    m_SerializedLabels: []
-    FlaggedDuringContentUpdateRestriction: 0
+  m_SerializeEntries: []
   m_ReadOnly: 1
   m_Settings: {fileID: 11400000, guid: 4f9e6ad425d2873ecb055455f9a39f58, type: 2}
   m_SchemaSet:

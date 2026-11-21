@@ -3720,8 +3720,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Infelizmente n\xE3o foi dessa vez, mas n\xE3o desista. \xC0s vezes um
-    fim \xE9 apenas o come\xE7o de outra jornada.\n\nQue tal tentar de novo?"
+  m_text: "Infelizmente no fue esta vez, pero no te rindas. A veces un
+    fin es solo el comienzo de otra jornada.\n\n\xBFQue tal intentar de nuevo?"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 9cc0f8926192f054497c9086591a2141, type: 2}
   m_sharedMaterial: {fileID: 5896909752060814302, guid: 9cc0f8926192f054497c9086591a2141,

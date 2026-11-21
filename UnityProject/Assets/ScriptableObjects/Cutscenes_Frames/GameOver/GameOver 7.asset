@@ -14,6 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Sprite: {fileID: 21300000, guid: 9bb2e61c355b1be469bb04762d406fb2, type: 3}
   TextStatus:
-    Text: "Nada que uma boa dose de seu ch\xE1zinho m\xE1gico sabor Maria Joana n\xE3o
-      resolva."
+    Text: "Nada que una buena taza de su t\xE9cito m\xE1gico sabor Mar\xEDa Juana no
+      resuelva."
   IsEndFrame: 0

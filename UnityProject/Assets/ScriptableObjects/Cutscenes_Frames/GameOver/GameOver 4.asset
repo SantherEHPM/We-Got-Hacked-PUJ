@@ -14,8 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Sprite: {fileID: 21300000, guid: 9bb2e61c355b1be469bb04762d406fb2, type: 3}
   TextStatus:
-    Text: "Tiago j\xE1 conseguia visualizar mentalmente o retorno triunfal ao supermercado.
-      As caixas, os corredores intermin\xE1veis, as cargas hor\xE1rias terr\xEDveis
-      e aquela senhora maldita que sempre tinha que pagar tudo com moedas de dez
-      centavos que acreditava ter deixado para tr\xE1s."
+    Text: "Tiago ya consegu\xEDa visualizar mentalmente el retorno triunfal al supermercado.
+      Las cajas, los pasillos interminables, las cargas horarias terribles
+      y aquella señora maldita que siempre ten\xEDa que pagar todo con monedas de diez
+      centavos que cre\xEDa haber dejado atr\xE1s."
   IsEndFrame: 0

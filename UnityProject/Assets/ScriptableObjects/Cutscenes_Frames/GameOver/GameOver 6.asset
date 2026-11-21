@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Sprite: {fileID: 21300000, guid: 9bb2e61c355b1be469bb04762d406fb2, type: 3}
   TextStatus:
-    Text: "Rafael, por outro lado, encarou a situa\xE7\xE3o de outra forma. Para
-      ele, aquilo n\xE3o passava do ponto baixo da hist\xF3ria, o momento em que
-      o her\xF3i sofre uma derrota devastadora antes de iniciar um novo arco de desenvolvimento. "
+    Text: "Rafael, por otro lado, afront\xF3 la situaci\xF3n de otra forma. Para
+      \xE9l, aquello no era m\xE1s que el punto bajo de la historia, el momento en que
+      el h\xE9roe sufre una derrota devastadora antes de iniciar un nuevo arco de desarrollo."
   IsEndFrame: 0

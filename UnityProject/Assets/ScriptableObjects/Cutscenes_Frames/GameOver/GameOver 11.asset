@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Sprite: {fileID: 21300000, guid: 9bb2e61c355b1be469bb04762d406fb2, type: 3}
   TextStatus:
-    Text: "A dor da rejei\xE7\xE3o nunca \xE9 gratificante, ela sabe disso. N\xE3o
-      era com todos os seus relacionamentos rom\xE2nticos fracassados e n\xE3o seria
-      agora. "
+    Text: "El dolor del rechazo nunca es gratificante, ella lo sabe. No
+      lo era con todas sus relaciones rom\xE1nticas fracasadas y no lo ser\xEDa
+      ahora."
   IsEndFrame: 0

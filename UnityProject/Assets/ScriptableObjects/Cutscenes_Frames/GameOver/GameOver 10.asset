@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Sprite: {fileID: 21300000, guid: 9bb2e61c355b1be469bb04762d406fb2, type: 3}
   TextStatus:
-    Text: "Raquel recebeu a not\xEDcia com a mesma postura que mantinha diante dos
-      incidentes mais cr\xEDticos. Em plena consci\xEAncia de que fez a equipe fez
-      o seu melhor, ainda que tenha sido um dos piores melhores que j\xE1 participou."
+    Text: "Raquel recibi\xF3 la noticia con la misma postura que manten\xEDa ante los
+      incidentes m\xE1s cr\xEDticos. En plena conciencia de que hizo que el equipo hiciera
+      lo mejor posible, aunque haya sido uno de los peores mejores en los que haya participado."
   IsEndFrame: 0

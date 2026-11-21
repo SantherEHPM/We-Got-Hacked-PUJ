@@ -14,8 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Sprite: {fileID: 21300000, guid: ac2c2ed059903bd429b41a236ffbf8e7, type: 3}
   TextStatus:
-    Text: "E assim como os alertas que piscam nas telas do SOC, as m\xE1s not\xEDcias
-      tamb\xE9m chegam r\xE1pido. A representante do RH comunicou a toda a equipe
-      respons\xE1vel pela petrol\xEDfera que, assim como o petr\xF3leo, eles escorreriam
-      para fora da empresa."
+    Text: "Y al igual que las alertas que parpadean en las pantallas del SOC, las malas noticias
+      tambi\xE9n llegan r\xE1pido. La representante de RR. HH. comunic\xF3 a todo el equipo
+      responsable de la petrolera que, al igual que el petr\xF3leo, se escurrir\xEDan
+      hacia fuera de la empresa."
   IsEndFrame: 0

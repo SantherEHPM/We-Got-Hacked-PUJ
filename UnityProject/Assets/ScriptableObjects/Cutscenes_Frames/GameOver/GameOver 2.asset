@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Sprite: {fileID: 21300000, guid: 9bb2e61c355b1be469bb04762d406fb2, type: 3}
   TextStatus:
-    Text: "Nesse dia, a PetroCais registrou sua menor cota\xE7\xE3o na bolsa em todo
-      o ano. Nossa equipe calou a boca de todos aqueles que disseram que eles iriam
-      conseguir."
+    Text: "En ese d\xEDa, PetroCais registr\xF3 su menor cotizaci\xF3n en la bolsa en todo
+      el año. Nuestro equipo hizo callar a todos aquellos que dijeron que lo
+      lograrían."
   IsEndFrame: 0
