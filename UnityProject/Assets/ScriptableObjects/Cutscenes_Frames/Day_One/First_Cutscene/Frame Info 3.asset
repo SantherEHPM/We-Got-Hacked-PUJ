@@ -14,7 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Sprite: {fileID: 21300000, guid: aa573fe888758f14ba5e84d755aed27a, type: 3}
   TextStatus:
-    Text: "Mas, em uma era onde o digital e o f\xEDsico se entrela\xE7am, toda a
-      sujeira viscosa escondida sob o concreto pode acabar vazando sem que um \xFAnico
-      parafuso seja tocado. E, assim, escorrer como petr\xF3leo."
+    Text: "Pero, en una era en la que lo digital y lo f\xEDsico se entrelazan, toda la suciedad viscosa escondida bajo el concreto puede terminar filtr\xE1ndose sin que se toque un solo tornillo. Y, as\xED, escurrirse como petr\xF3leo."
   IsEndFrame: 0

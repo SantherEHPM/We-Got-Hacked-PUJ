@@ -14,6 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Sprite: {fileID: 21300000, guid: 2803c9e9bace1af46b642453a36357c9, type: 3}
   TextStatus:
-    Text: "Enquanto isso, n\xE3o muito longe dali, em um dos pr\xE9dios, uma apresenta\xE7\xE3o
-      se preparava para impactar uma vasta plateia de oito integrantes."
+    Text: "Mientras tanto, no muy lejos de all\xED, en uno de los edificios, una presentaci\xF3n se preparaba para impactar a una vasta audiencia de ocho integrantes."
   IsEndFrame: 0

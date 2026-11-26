@@ -14,6 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Sprite: {fileID: 21300000, guid: 16cbdfc2f7f7eff4ca347c2922831854, type: 3}
   TextStatus:
-    Text: "<b>Tiago:</b> Pobre n\xE3o tem um dia de paz mesmo... Mas chega de enrolar!
-      N\xE3o quero vacilar no primeiro dia."
+    Text: "<b>Tiago:</b> Los pobres nunca tenemos un d\xEDa de paz, de verdad... \xA1Pero basta de rodeos! No quiero meter la pata en el primer d\xEDa."
   IsEndFrame: 0

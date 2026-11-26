@@ -14,7 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Sprite: {fileID: 21300000, guid: ffeaf5c4727b5f64eb4a5bb34fe6d405, type: 3}
   TextStatus:
-    Text: "O trabalho era exaustivo, mas certas \xE1reas do ambiente pareciam ter
-      sido projetadas para suavizar o peso da rotina. E impedir que os funcion\xE1rios
-      tivessem burnout antes do fim do expediente."
+    Text: "El trabajo era agotador, pero ciertas \xE1reas del ambiente parec\xEDan dise\xF1adas para suavizar el peso de la rutina. Y evitar que los empleados sufrieran burnout antes de que terminara la jornada."
   IsEndFrame: 0

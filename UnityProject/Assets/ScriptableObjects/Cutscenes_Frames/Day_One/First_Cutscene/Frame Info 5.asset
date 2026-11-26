@@ -14,6 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Sprite: {fileID: 21300000, guid: ee110f50477283f41919dc36fbaeb858, type: 3}
   TextStatus:
-    Text: "Uma nova equipe come\xE7ar\xE1 hoje, composta pelos analistas mais qualificados
-      que o or\xE7amento permitiu."
+    Text: "Un nuevo equipo comenzar\xE1 hoy, compuesto por los analistas m\xE1s calificados que permiti\xF3 el presupuesto."
   IsEndFrame: 0

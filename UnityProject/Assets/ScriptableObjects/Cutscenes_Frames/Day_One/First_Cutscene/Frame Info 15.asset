@@ -14,7 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Sprite: {fileID: 21300000, guid: 34ba0d2e78aa35f43b72df72675b3cb3, type: 3}
   TextStatus:
-    Text: "Sua colet\xE2nea de itens da cultura geek preenchiam o espa\xE7o da mesa,
-      exalando a ess\xEAncia de um jovem nerd. Tamb\xE9m conhecido como cheiro de
-      salgadinho velho e decis\xF5es financeiras question\xE1veis."
+    Text: "Su colecci\xF3n de art\xEDculos de la cultura geek llenaba el espacio del escritorio, exhalando la esencia de un joven nerd. Tambi\xE9n conocida como olor a snacks viejos y decisiones financieras cuestionables."
   IsEndFrame: 0

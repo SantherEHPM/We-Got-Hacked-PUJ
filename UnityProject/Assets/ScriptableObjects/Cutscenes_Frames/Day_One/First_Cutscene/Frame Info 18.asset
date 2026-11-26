@@ -14,7 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Sprite: {fileID: 21300000, guid: 6f98c2e3f089c94409add8355bf419ba, type: 3}
   TextStatus:
-    Text: "Enquanto isso, quem estiver acompanhando essa hist\xF3ria, e quiser garantir
-      que ela esteja sendo salva tamb\xE9m, precisar\xE1 aguardar a troca de turno
-      entre os analistas."
+    Text: "Mientras tanto, quien est\xE9 siguiendo esta historia y quiera asegurarse de que tambi\xE9n se est\xE9 guardando, deber\xE1 esperar el cambio de turno entre los analistas."
   IsEndFrame: 0

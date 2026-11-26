@@ -14,7 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Sprite: {fileID: 21300000, guid: ae65990a3eb11664f94127ec03b5de9d, type: 3}
   TextStatus:
-    Text: "A PetroCais entregou sua seguran\xE7a \xE0 C.A.F.E., que, no lugar de
-      capacetes, ferramentas e oper\xE1rios suados, usar\xE1 computadores, algoritmos
-      e analistas de olheiras profundas para antecipar o inimigo."
+    Text: "PetroCais entreg\xF3 su seguridad a C.A.F.E., que, en lugar de cascos, herramientas y obreros sudados, usar\xE1 computadores, algoritmos y analistas de ojeras profundas para anticiparse al enemigo."
   IsEndFrame: 0
