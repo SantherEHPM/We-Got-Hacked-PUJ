@@ -23,22 +23,23 @@ MonoBehaviour:
     Profile: {fileID: 21300000, guid: 156ba49a552daea40b1ad0b3fe419aae, type: 3}
     Name: 'Arthur | Atura  '
     Email: arthur.turi@atura.com
-  Title: "Programa\xE7\xE3o de P\xEDtons com Python!"
-  Content: "<b><sprite index=\"1334\"> Ei, Tiago!</b>\n\nAqui \xE9 o Arthur, da Atura!\n\nT\xE1
-    a fim de aprimorar suas habilidades em programa\xE7\xE3o e entrar de cabe\xE7a
-    na rob\xF3tica com Python? A Atura est\xE1 com inscri\xE7\xF5es abertas para
-    a nova turma de Programa\xE7\xE3o de P\xEDtons com Python! <sprite index=\"732\"><sprite
-    index=\"312\">\n\n<b><sprite index=\"987\"> O que voc\xEA aprender\xE1 no curso:
-    \u2063/b>\n<b><sprite index=\"181\"> Fundamentos do Python aplicado \xE0 rob\xF3tica.</b>\n<b><sprite
-    index=\"732\"> Programa\xE7\xE3o de movimenta\xE7\xE3o aut\xF4noma para cobras
-    rob\xF4s.</b>\n<b><sprite index=\"362\"> Algoritmos de IA para navega\xE7\xE3o
-    e reconhecimento de obst\xE1culos.</b>\n<b><sprite index=\"162\"> Aulas din\xE2micas
-    e pr\xE1ticas, com material exclusivo.</b>\n\nE uma participa\xE7\xE3o especial:\LJade
-    Piton, a ex-participante do Big Bang Brasil, o reality show focado na conviv\xEAncia
-    entre estudiosos renomados. Al\xE9m de atriz, ela tamb\xE9m \xE9 especialista
-    em serpentes e vai te guiar por m\xF3dulos de biologia geral, ensinando como
-    esses seres fascinantes se comportam na natureza.\n\nN\xE3o surta e vem pra Atura!\n\n<b>Arthur
-    Turi</b>\n<b>Experi\xEAncia de Estudante | Atura</b>"
+  Title: "\xA1Programaci\xF3n de Pitones con Python!"
+  Content: "<b><sprite index=\"1334\"> \xA1Ey, Tiago!</b>\n\n\xA1Aqu\xED Arthur,
+    de Atura!\n\n\xBFTienes ganas de perfeccionar tus habilidades de programaci\xF3n
+    y meterte de lleno en la rob\xF3tica con Python? \xA1Atura tiene inscripciones
+    abiertas para la nueva cohorte de Programaci\xF3n de Pitones con Python! <sprite
+    index=\"732\"><sprite index=\"312\">\n\n<b><sprite index=\"987\"> Lo que aprender\xE1s
+    en el curso: \u2063/b>\n<b><sprite index=\"181\"> Fundamentos de Python aplicados
+    a la rob\xF3tica.</b>\n<b><sprite index=\"732\"> Programaci\xF3n de movimiento
+    aut\xF3nomo para serpientes robot.</b>\n<b><sprite index=\"362\"> Algoritmos
+    de IA para navegaci\xF3n y reconocimiento de obst\xE1culos.</b>\n<b><sprite index=\"162\">
+    Clases din\xE1micas y pr\xE1cticas, con material exclusivo.</b>\n\nY una participaci\xF3n
+    especial: Jade Piton, la exconcursante de Big Bang Brasil, el reality show centrado
+    en la convivencia entre estudiosos renombrados. Adem\xE1s de actriz, tambi\xE9n
+    es experta en serpientes y te guiar\xE1 por m\xF3dulos de biolog\xEDa general,
+    ense\xF1\xE1ndote c\xF3mo se comportan en la naturaleza estos seres fascinantes.\n\n\xA1No
+    te alteres y vente a Atura!\n\n<b>Arthur Turi</b>\n<b>Experiencia Estudiantil
+    | Atura</b>"
   HasResponse: 0
   QuestionText: 
   ConfirmQuestionText: 

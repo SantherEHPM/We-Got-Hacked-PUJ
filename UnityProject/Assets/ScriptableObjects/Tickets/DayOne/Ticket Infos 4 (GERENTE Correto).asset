@@ -16,14 +16,14 @@ MonoBehaviour:
   ID: 7493
   IPOrigem: 198.51.100.10
   IPDestiny: 192.0.2.14
-  Location: America do Sul - Brasil
+  Location: America del Sur - Brasil
   DeviceAttacked: 1
   Origin: 3
   DateDay: 20/05/2022
   DateHour: 23:27:46
   RiskLevel: 5
-  SiemLogName: "Sem informa\xE7\xF5es de LOG no momento."
-  SiemLog: "Sem informa\xE7\xF5es de LOG no momento."
+  SiemLogName: "Sin informaci\xF3n de LOG por el momento."
+  SiemLog: "Sin informaci\xF3n de LOG por el momento."
   Loggs:
   - IsCorrect: 0
     Log: 201.89.121.33 [20/Mai/2022:23:24:32 -0300] "GET /login HTTP/1.1" 201 "https://sustentabilidade.petrocais.com.br"

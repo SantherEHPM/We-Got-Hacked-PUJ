@@ -23,19 +23,18 @@ MonoBehaviour:
     Profile: {fileID: 21300000, guid: d3a61ecfba5efe549b57fa9990416c2f, type: 3}
     Name: Central de Suporte | C.A.F.E.
     Email: sofia.porto.suporte@cafesoc.com
-  Title: Alerta de E-mails de Spam
-  Content: "<b>Ol\xE1, equipe C.A.F.E.,</b>\n\nParece que a SpamKator, a nossa intelig\xEAncia
-    artificial que bloqueia spams deu defeito bem na semana de folga do programador
-    respons\xE1vel...\n\nPor causa disso, estamos recebendo uma\_tonelada de e-mails
-    suspeitos!\n\nA boa not\xEDcia:\nConseguimos bloquear os\_links maliciosos\_desses
-    e-mails, ent\xE3o n\xE3o h\xE1 risco de clicar em nada perigoso.\n\nA not\xEDcia
-    n\xE3o t\xE3o boa:\nO\_conte\xFAdo dos e-mails\_ainda est\xE1 chegando na sua
-    caixa de entrada.\n\n<b>Voc\xEA pode ler o conte\xFAdo dessas mensagens sem nenhum
-    risco, mas lembre-se de priorizar os e-mails corporativos e dos outros integrantes
-    do SOC, assim manteremos o bom funcionamento.</b>\n\nEnt\xE3o, se voc\xEA receber
-    promo\xE7\xF5es milagrosas, jogos de apostas ou venda de cursos... J\xE1 sabe
-    que \xE9 spam!\n\n<b><sprite index=\"528\"> Com amor e caf\xE9,</b>\n<b>Central
-    de Suporte | C.A.F.E.</b>"
+  Title: Alerta de Correos de Spam
+  Content: "<b>\xA1Hola, equipo C.A.F.E.,</b>\n\nParece que SpamKator, nuestra inteligencia
+    artificial que bloquea el spam, fall\xF3 justo en la semana libre del programador
+    encargado...\n\n\xA1Por eso estamos recibiendo una tonelada de correos sospechosos!\n\nLa
+    buena noticia:\nLogramos bloquear los enlaces maliciosos de esos correos, as\xED
+    que no hay riesgo de hacer clic en nada peligroso.\n\nLa noticia no tan buena:\nEl
+    contenido de los correos sigue llegando a tu bandeja de entrada.\n\n<b>Puedes
+    leer el contenido de esos mensajes sin ning\xFAn riesgo, pero recuerda priorizar
+    los correos corporativos y los de los dem\xE1s integrantes del SOC; as\xED mantendremos
+    el buen funcionamiento.</b>\n\nAs\xED que, si recibes promociones milagrosas,
+    juegos de apuestas o venta de cursos... \xA1Ya sabes que es spam!\n\n<b><sprite
+    index=\"528\"> Con amor y caf\xE9,</b>\n<b>Centro de Soporte | C.A.F.E.</b>"
   HasResponse: 0
   QuestionText: 
   ConfirmQuestionText: 

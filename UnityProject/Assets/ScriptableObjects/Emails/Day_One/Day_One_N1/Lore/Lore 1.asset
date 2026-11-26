@@ -23,20 +23,20 @@ MonoBehaviour:
     Profile: {fileID: 21300000, guid: 686d8fd053b0bc44783d8244809bd5f3, type: 3}
     Name: Raquel Garcia Hent
     Email: raquel.g.hent@cafesoc.com
-  Title: "Advert\xEAncia e Expectativas de Desempenho"
-  Content: "<b>Prezado Sr. Nogueira Vatto,</b>\n\n<b>\xC9 com prazer que informo
-    que seu acesso ao SIEMtinel, nossa plataforma de monitoramento e resposta a incidentes,
-    j\xE1 se encontra devidamente desbloqueado.</b>\n\nSeu papel \xE9 identificar
-    e filtrar os alertas, garantindo que somente os verdadeiros positivos sejam encaminhados
-    ao nosso analista pleno para resolu\xE7\xE3o.\n\n<b>Ao utilizar o software, lembre-se
-    de seguir a ordem de risco. Sempre inicie pelos de n\xEDvel superior, destacados
-    em vermelho. A psicologia das cores associa o vermelho a perigo e urg\xEAncia.</b>
-    Outras interpreta\xE7\xF5es indicam paix\xE3o ou fome, mas s\xE3o irrelevantes
-    neste contexto.\n\nAl\xE9m disso, mantenha-se atento aos e-mails da Gazeta do
-    Cyber, portal de not\xEDcias parceiro da C.A.F.E., que re\xFAne informa\xE7\xF5es
-    relevantes, na maioria das vezes, sobre o cen\xE1rio digital, movimenta\xE7\xF5es
-    do setor petrol\xEDfero e outros t\xF3picos variados.\n\nMantenha o foco.\n\n<b>Atenciosamente,</b>\n<b>Raquel
-    Garcia Hent.</b>\n<b>Gerente de Ciberseguran\xE7a - C.A.F.E.</b>"
+  Title: "Advertencia y Expectativas de Desempe\xF1o"
+  Content: "<b>Estimado Sr. Nogueira Vatto,</b>\n\n<b>Me complace informarte que
+    tu acceso a SIEMtinel, nuestra plataforma de monitoreo y respuesta a incidentes,
+    ya se encuentra debidamente desbloqueado.</b>\n\nTu funci\xF3n es identificar
+    y filtrar las alertas, asegur\xE1ndote de que solo los verdaderos positivos sean
+    escalados a nuestro analista semi-senior para su resoluci\xF3n.\n\n<b>Al usar
+    el software, recuerda seguir el orden de riesgo. Empieza siempre por los de nivel
+    superior, resaltados en rojo. La psicolog\xEDa del color asocia el rojo con peligro
+    y urgencia.</b> Otras interpretaciones apuntan a pasi\xF3n o hambre, pero son
+    irrelevantes en este contexto.\n\nAdem\xE1s, mantente atento a los correos de
+    Gazeta do Cyber, portal de noticias aliado de C.A.F.E., que re\xFAne informaci\xF3n
+    relevante, la mayor parte del tiempo, sobre el panorama digital, movimientos
+    del sector petrolero y otros temas variados.\n\nMant\xE9n el enfoque.\n\n<b>Atentamente,</b>\n<b>Raquel
+    Garcia Hent.</b>\n<b>Gerente de Ciberseguridad - C.A.F.E.</b>"
   HasResponse: 0
   QuestionText: "O que ser\xE1 que responde para a Raquel?"
   ConfirmQuestionText: 

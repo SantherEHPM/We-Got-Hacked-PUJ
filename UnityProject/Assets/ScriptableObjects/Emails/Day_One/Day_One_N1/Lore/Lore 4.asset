@@ -24,28 +24,26 @@ MonoBehaviour:
     Name: Raquel Garcia Hent
     Email: raquel.g.hent@cafesoc.com
   Title: Abertura de Ticket
-  Content: "<b>Prezado Sr. Nogueira Vatto,</b>\n\nObrigada pelo retorno.\n\nVoc\xEA
-    tem raz\xE3o. N\xE3o \xE9 produtivo filosofar sobre as cr\xEDticas construtivas
-    direcionadas \xE0 \xEDndole da petrol\xEDfera. Temos tarefas mais objetivas a
-    cumprir.\n\n<b>Agora, preciso que voc\xEA crie e configure corretamente o ticket
-    no Tick Task, utilizando como base as informa\xE7\xF5es j\xE1 dispon\xEDveis
-    no SIEMtinel.</b> Espero que voc\xEA tenha percebido que elas n\xE3o est\xE3o
-    ali apenas para fins decorativos.\n\nNo sistema, h\xE1 v\xE1rios alertas, mas
-    somente um deles corresponde ao ataque referente ao website da PetroCais. \xC9
-    essencial que voc\xEA analise os detalhes de cada um e fique atento a poss\xEDveis
-    informa\xE7\xF5es importantes que podem ser encontradas na p\xE1gina hackeada.\n\nDevo
-    acrescentar que sou uma entusiasta do uso de listas, mesmo quando n\xE3o s\xE3o
-    estritamente necess\xE1rias, portanto segue abaixo um resumo objetivo dos pr\xF3ximos
-    passos esperados.\n\n<b>Passos importantes:\n\u2014 Analise todos os alertas
-    no SIEMtinel.\n\u2014 Identifique aquele que corresponde ao incidente.\n\u2014
-    Verifique a p\xE1gina em busca de informa\xE7\xF5es.\n\u2014 Escolha o playbook
-    correto.\n\u2014 Preencha todas as informa\xE7\xF5es no ticket.\n\u2014 Comunique
-    \xE0 equipe.</b>\n\n<b>Devo lembrar que a comunica\xE7\xE3o deve ser realizada
-    por meio da troca de e-mails, utilizando aquele grande bot\xE3o localizado no
-    canto superior direito.</b> Estou refor\xE7ando esse aviso porque algumas pessoas
-    desatentas aparentemente esquecem da exist\xEAncia dele por algum motivo.\n\nMantenha
-    o foco.\n\n<b>Atenciosamente,</b>\n<b>Raquel Garcia Hent.</b>\n<b>Gerente de
-    Ciberseguran\xE7a - C.A.F.E.</b>"
+  Content: "<b>Estimado Sr. Nogueira Vatto,</b>\n\nGracias por tu respuesta.\n\nTienes
+    raz\xF3n. No es productivo filosofar sobre las cr\xEDticas constructivas dirigidas
+    a la reputaci\xF3n de la petrolera. Tenemos tareas m\xE1s objetivas por cumplir.\n\n<b>Ahora,
+    necesito que crees y configures correctamente el ticket en Tick Task, tomando
+    como base la informaci\xF3n ya disponible en SIEMtinel.</b> Espero que hayas
+    notado que no est\xE1 ah\xED solo con fines decorativos.\n\nEn el sistema hay
+    varias alertas, pero solo una de ellas corresponde al ataque referente al sitio
+    web de PetroCais. Es fundamental que analices los detalles de cada una y est\xE9s
+    atento a posibles datos importantes que puedan encontrarse en la p\xE1gina hackeada.\n\nDebo
+    a\xF1adir que soy una entusiasta del uso de listas, incluso cuando no son estrictamente
+    necesarias, as\xED que a continuaci\xF3n va un resumen objetivo de los pr\xF3ximos
+    pasos esperados.\n\n<b>Pasos importantes:\n\u2014 Analiza todas las alertas en
+    SIEMtinel.\n\u2014 Identifica la que corresponde al incidente.\n\u2014 Verifica
+    la p\xE1gina en busca de informaci\xF3n.\n\u2014 Elige el playbook correcto.\n\u2014
+    Completa toda la informaci\xF3n en el ticket.\n\u2014 Comun\xEDcalo al equipo.</b>\n\n<b>Debo
+    recordarte que la comunicaci\xF3n debe realizarse mediante el intercambio de
+    correos electr\xF3nicos, utilizando ese gran bot\xF3n ubicado en la esquina superior
+    derecha.</b> Refuerzo este aviso porque algunas personas desatentas aparentemente
+    olvidan su existencia por alg\xFAn motivo.\n\nMant\xE9n el enfoque.\n\n<b>Atentamente,</b>\n<b>Raquel
+    Garcia Hent.</b>\n<b>Gerente de Ciberseguridad - C.A.F.E.</b>"
   HasResponse: 0
   QuestionText: "O que ser\xE1 que responde para a Raquel?"
   ConfirmQuestionText: 
@@ -129,5 +127,5 @@ MonoBehaviour:
     HasEmailEvent: 1
     HasNormalEvent: 1
     EmailTypeToCreate: 0
-    EmailEventSended: 0
+    EmailEventSended: 1
     NormalEventSended: 1

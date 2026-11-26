@@ -16,14 +16,14 @@ MonoBehaviour:
   ID: 6688
   IPOrigem: 203.0.113.190
   IPDestiny: 192.0.2.12
-  Location: America do Norte - Canada
+  Location: America del Norte - Canada
   DeviceAttacked: 0
   Origin: 1
   DateDay: 20/05/2022
   DateHour: 23:15:01
   RiskLevel: 2
-  SiemLogName: "Sem informa\xE7\xF5es de LOG no momento."
-  SiemLog: "Sem informa\xE7\xF5es de LOG no momento."
+  SiemLogName: "Sin informaci\xF3n de LOG por el momento."
+  SiemLog: "Sin informaci\xF3n de LOG por el momento."
   Loggs:
   - IsCorrect: 0
     Log: 201.57.89.142 [20/Mai/2022:11:17:16 -0300] "POST /status HTTP/1.1" 204 "https://sustentabilidade.petrocais.com.br"

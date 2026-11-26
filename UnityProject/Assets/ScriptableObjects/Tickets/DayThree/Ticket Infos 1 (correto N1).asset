@@ -22,8 +22,8 @@ MonoBehaviour:
   DateDay: 
   DateHour: 
   RiskLevel: 4
-  SiemLogName: "Sem informa\xE7\xF5es de LOG no momento."
-  SiemLog: "Sem informa\xE7\xF5es de LOG no momento."
+  SiemLogName: "Sin informaci\xF3n de LOG por el momento."
+  SiemLog: "Sin informaci\xF3n de LOG por el momento."
   Loggs: []
   RemotopiaUser:
     Name: 

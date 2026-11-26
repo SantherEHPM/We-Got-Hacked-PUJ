@@ -23,23 +23,23 @@ MonoBehaviour:
     Profile: {fileID: 21300000, guid: 686d8fd053b0bc44783d8244809bd5f3, type: 3}
     Name: Raquel Garcia Hent
     Email: raquel.g.hent@cafesoc.com
-  Title: "Ajuste Necess\xE1rio no Ticket"
-  Content: "<b>Prezado Sr. Nogueira Vatto,</b>\n\nO ticket que voc\xEA criou precisa
-    de ajustes.\n\nFelizmente, n\xE3o vivemos mais em uma \xE9poca em que erros banais
-    eram punidos com apedrejamentos p\xFAblicos ou execu\xE7\xF5es brutais, portanto
-    fique tranquilo. Sua integridade f\xEDsica n\xE3o est\xE1 em risco.\n\nPor\xE9m,
-    pe\xE7o que redobre sua aten\xE7\xE3o no pr\xF3ximo envio. \xC9 essencial que
-    todas as informa\xE7\xF5es estejam conforme o procedimento para a equipe poder
-    atuar eficientemente.\n\nUm deslize comum que percebi em outros funcion\xE1rios
-    desatentos est\xE1 relacionado \xE0 identifica\xE7\xE3o das poss\xEDveis origens
-    dos incidentes. Portanto, lembre-se:\n\n<b>WAF:</b> sistema que protege aplica\xE7\xF5es
-    web ao filtrar e bloquear acessos maliciosos em sites e servi\xE7os online.\n
-    <b>IDS/IPS:</b> sistema respons\xE1vel por detectar e/ou bloquear atividades
-    suspeitas e tentativas de intrus\xE3o em redes.\n <b>EDR:</b> solu\xE7\xE3o de
-    seguran\xE7a que monitora dispositivos finais para identificar, analisar e responder
-    a amea\xE7as.\n\n<b>Por favor, revise o ticket no Tick Task e corrija as informa\xE7\xF5es
-    incorretas identificadas.</b>\n\nMantenha o foco.\n\n<b>Atenciosamente,</b>\n<b>Raquel
-    Garcia Hent.</b>\n<b>Gerente de Ciberseguran\xE7a - C.A.F.E.</b>"
+  Title: Ajuste Necesario en el Ticket
+  Content: "<b>Estimado Sr. Nogueira Vatto,</b>\n\nEl ticket que creaste necesita
+    ajustes.\n\nPor suerte, ya no vivimos en una \xE9poca en la que los errores triviales
+    se castigaban con lapidaciones p\xFAblicas o ejecuciones brutales, as\xED que
+    qu\xE9date tranquilo. Tu integridad f\xEDsica no corre peligro.\n\nSin embargo,
+    te pido que redobles tu atenci\xF3n en el pr\xF3ximo env\xEDo. Es fundamental
+    que toda la informaci\xF3n est\xE9 conforme al procedimiento para que el equipo
+    pueda actuar con eficiencia.\n\nUn descuido habitual que he notado en otros empleados
+    distra\xEDdos est\xE1 relacionado con la identificaci\xF3n de los posibles or\xEDgenes
+    de los incidentes. Por lo tanto, recuerda:\n\n<b>WAF:</b> sistema que protege
+    aplicaciones web al filtrar y bloquear accesos maliciosos en sitios y servicios
+    online.\n <b>IDS/IPS:</b> sistema encargado de detectar y/o bloquear actividades
+    sospechosas y tentativas de intrusi\xF3n en redes.\n <b>EDR:</b> soluci\xF3n
+    de seguridad que monitoriza dispositivos finales para identificar, analizar y
+    responder a amenazas.\n\n<b>Por favor, revisa el ticket en Tick Task y corrige
+    la informaci\xF3n incorrecta identificada.</b>\n\nMant\xE9n el enfoque.\n\n<b>Atentamente,</b>\n<b>Raquel
+    Garcia Hent.</b>\n<b>Gerente de Ciberseguridad - C.A.F.E.</b>"
   HasResponse: 0
   QuestionText: "O que ser\xE1 que responde para a Raquel?"
   ConfirmQuestionText: 

@@ -16,14 +16,14 @@ MonoBehaviour:
   ID: 8966
   IPOrigem: 198.51.100.183
   IPDestiny: 192.0.2.1
-  Location: America do Norte - Estados Unidos
+  Location: America del Norte - Estados Unidos
   DeviceAttacked: 1
   Origin: 4
   DateDay: 20/05/2022
   DateHour: 23:19:43
   RiskLevel: 3
-  SiemLogName: "Sem informa\xE7\xF5es de LOG no momento."
-  SiemLog: "Sem informa\xE7\xF5es de LOG no momento."
+  SiemLogName: "Sin informaci\xF3n de LOG por el momento."
+  SiemLog: "Sin informaci\xF3n de LOG por el momento."
   Loggs:
   - IsCorrect: 0
     Log: 236.192.101.25 [20/Mai/2022:11:19:43 -0300] "POST /config HTTP/1.1" 233

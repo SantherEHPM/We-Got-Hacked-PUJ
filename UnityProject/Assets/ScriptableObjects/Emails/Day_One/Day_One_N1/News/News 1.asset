@@ -23,20 +23,20 @@ MonoBehaviour:
     Profile: {fileID: 21300000, guid: 5b2a06d82861d7a48a992f2e581b08e0, type: 3}
     Name: Gazeta do Cyber
     Email: assinante@gazetadocyber.com
-  Title: "Lan\xE7amento de Nova Gasolina com Cheiro de Caf\xE9"
-  Content: "</b><sprite index=\"103\">Petr\xF3leo, Seguran\xE7a e Muito Caf\xE9<sprite
-    index=\"528\"></b>\n\nA\_empresa petrol\xEDfera PetroCais anunciou uma parceria
-    estrat\xE9gica com a\_C.A.F.E. (Cybersecurity and Assurance For Enterprises),
-    empresa conhecida por focar na ciberseguran\xE7a de empresas, para fortalecer
-    suas defesas contra amea\xE7as digitais. <sprite index=\"103\"><sprite index=\"338\">\n\n<b>Para
-    celebrar a parceria, a PetroCais lan\xE7ou o\_Caf\xE9Power, um combust\xEDvel
-    inovador que combina alta efici\xEAncia energ\xE9tica com um aroma \xFAnico de
-    caf\xE9. <sprite index=\"528\"></b>\n\n\"O Caf\xE9Power n\xE3o \xE9 s\xF3 uma
-    gasolina qualquer\u2026 \xC9 uma experi\xEAncia! E n\xE3o, ele n\xE3o causa nenhum
-    efeito colateral.\", afirmou Enzo Kaiser, CEO da PetroCais, mesmo ap\xF3s citarmos
-    os 26 novos casos de tuberculose na regi\xE3o.<sprite index=\"766\">\n\n<b><sprite
-    index=\"863\">Suas Not\xEDcias Sempre Quentinhas e Criptografadas <sprite index=\"23\"></b>\n<b>Gazeta
-    do Cyber</b>\n"
+  Title: "Lanzamiento de Nueva Gasolina con Aroma a Caf\xE9"
+  Content: "</b><sprite index=\"103\">Petr\xF3leo, Seguridad y Mucho Caf\xE9<sprite
+    index=\"528\"></b>\n\nLa empresa petrolera PetroCais anunci\xF3 una alianza estrat\xE9gica
+    con C.A.F.E. (Cybersecurity and Assurance For Enterprises), empresa conocida
+    por enfocarse en la ciberseguridad corporativa, para fortalecer sus defensas
+    contra amenazas digitales. <sprite index=\"103\"><sprite index=\"338\">\n\n<b>Para
+    celebrar la alianza, PetroCais lanz\xF3 Caf\xE9Power, un combustible innovador
+    que combina alta eficiencia energ\xE9tica con un aroma \xFAnico a caf\xE9. <sprite
+    index=\"528\"></b>\n\n\"Caf\xE9Power no es solo una gasolina cualquiera\u2026
+    \xA1Es una experiencia! Y no, no causa ning\xFAn efecto secundario.\", afirm\xF3
+    Enzo Kaiser, CEO de PetroCais, incluso despu\xE9s de que mencion\xE1ramos los
+    26 nuevos casos de tuberculosis en la regi\xF3n.<sprite index=\"766\">\n\n<b><sprite
+    index=\"863\">Tus Noticias Siempre Calentitas y Cifradas <sprite index=\"23\"></b>\n<b>Gaceta
+    del Cyber</b>"
   HasResponse: 0
   QuestionText: 
   ConfirmQuestionText: 

@@ -23,30 +23,30 @@ MonoBehaviour:
     Profile: {fileID: 21300000, guid: 686d8fd053b0bc44783d8244809bd5f3, type: 3}
     Name: Raquel Garcia Hent
     Email: raquel.g.hent@cafesoc.com
-  Title: "Boas-vindas \xE0 C.A.F.E! "
-  Content: "<b>Prezado Sr. Nogueira Vatto,</b>\n\nBem-vindo ao SOC da C.A.F.E (Cybersecurity
-    and Assurance For Enterprises).\n\nMeu nome \xE9 Raquel Garcia Hent, Gerente
-    de Ciberseguran\xE7a, e sou a respons\xE1vel por coordenar a equipe encarregada
-    da prote\xE7\xE3o da petrol\xEDfera PetroCais. Voc\xEA assumir\xE1 o papel de
-    analista j\xFAnior, assim como durante a semana de treinamento onde atuamos.\L\nSe
-    minha mem\xF3ria n\xE3o falha, voc\xEA era o integrante que utilizava como imagem
-    de perfil o desenho de uma garota japonesa. Fico satisfeita que tenha acatado
-    minha sugest\xE3o e ajustado sua foto para algo mais condizente com o ambiente
-    profissional. Seriedade \xE9 indispens\xE1vel neste setor.\n\nGostaria de alert\xE1-lo
-    sobre poss\xEDveis deslizes futuros. Errar \xE9 humano. J\xE1 persistir no erro,
-    no entanto, demonstra falta de compreens\xE3o cognitiva.\n\n<b>\xC9 essencial
-    ter em mente que at\xE9 mesmo os menores equ\xEDvocos podem comprometer a reputa\xE7\xE3o
-    da PetroCais e impactar diretamente seu valor na bolsa de valores.</b> Portanto,
-    avalie cuidadosamente cada a\xE7\xE3o antes de execut\xE1-la.\n\nRecomendo que
-    acompanhe com frequ\xEAncia o website da Dark Gold Stock Exchange.\n\n<b>Caso
-    o valor das a\xE7\xF5es da PetroCais caia abaixo de R$ 10,00, as consequ\xEAncias
-    ser\xE3o imediatas e severas, incluindo a demiss\xE3o de toda a equipe envolvida.</b>
-    Portanto, se n\xE3o deseja ser responsabilizado legalmente pela perda do meu
-    cargo, recomendo que se dedique \xE0s suas atribui\xE7\xF5es. Ou contrate um
-    bom advogado.\n\nPor fim, solicito que n\xE3o subestime o turno da noite. Enquanto
-    a maioria descansa, muitos dos ataques hacktivistas acontecem. Nossa fun\xE7\xE3o
-    \xE9 literalmente trabalhar enquanto eles dormem.\n\nMantenha o foco.\n\n<b>Atenciosamente,</b>\n<b>Raquel
-    Garcia Hent.</b>\n<b>Gerente de Ciberseguran\xE7a - C.A.F.E.</b>"
+  Title: "\xA1Bienvenido a C.A.F.E!"
+  Content: "<b>Estimado Sr. Nogueira Vatto,</b>\n\nBienvenido al SOC de C.A.F.E (Cybersecurity
+    and Assurance For Enterprises).\n\nMi nombre es Raquel Garcia Hent, Gerente de
+    Ciberseguridad, y soy la responsable de coordinar al equipo encargado de la protecci\xF3n
+    de la petrolera PetroCais. Asumir\xE1s el rol de analista junior, tal como durante
+    la semana de capacitaci\xF3n en la que colaboramos.\n\nSi mi memoria no me falla,
+    t\xFA eras el integrante que usaba como foto de perfil el dibujo de una chica
+    japonesa. Me alegra que hayas acatado mi sugerencia y ajustado tu imagen a algo
+    m\xE1s acorde con el entorno profesional. La seriedad es indispensable en este
+    sector.\n\nMe gustar\xEDa alertarte sobre posibles tropiezos futuros. Errar es
+    humano. Persistir en el error, sin embargo, demuestra falta de comprensi\xF3n
+    cognitiva.\n\n<b>Es fundamental tener en cuenta que incluso los errores m\xE1s
+    leves pueden comprometer la reputaci\xF3n de PetroCais e impactar directamente
+    su cotizaci\xF3n en la bolsa de valores.</b> Por lo tanto, eval\xFAa con cuidado
+    cada acci\xF3n antes de ejecutarla.\n\nTe recomiendo revisar con frecuencia el
+    sitio web de Dark Gold Stock Exchange.\n\n<b>En caso de que el valor de las acciones
+    de PetroCais caiga por debajo de R$ 10,00, las consecuencias ser\xE1n inmediatas
+    y severas, incluyendo el despido de todo el equipo involucrado.</b> As\xED que,
+    si no deseas ser responsabilizado legalmente por la p\xE9rdida de mi puesto,
+    te sugiero que te dediques a tus funciones. O que consigas un buen abogado.\n\nPor
+    \xFAltimo, te pido que no subestimes el turno nocturno. Mientras la mayor\xEDa
+    descansa, muchos de los ataques hacktivistas ocurren. Nuestra labor es, literalmente,
+    trabajar mientras ellos duermen.\n\nMant\xE9n el enfoque.\n\n<b>Atentamente,</b>\n<b>Raquel
+    Garcia Hent.</b>\n<b>Gerente de Ciberseguridad - C.A.F.E.</b>"
   HasResponse: 0
   QuestionText: "O que ser\xE1 que responde para a Raquel?"
   ConfirmQuestionText: 
@@ -119,4 +119,4 @@ MonoBehaviour:
     HasNormalEvent: 0
     EmailTypeToCreate: 0
     EmailEventSended: 0
-    NormalEventSended: 1
+    NormalEventSended: 0
