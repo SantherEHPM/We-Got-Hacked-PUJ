@@ -14,6 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Sprite: {fileID: 21300000, guid: d83fbf9a40ef0204db460371ff2a49f7, type: 3}
   TextStatus:
-    Text: "O trabalho aqui estava feito, mas a opera\xE7\xE3o seguia adiante. N\xE3o
-      \xE9 somente no pr\xE9dio da C.A.F.E. que os incidentes de cyber s\xE3o resolvidos."
+    Text: "El trabajo aqu\xED estaba hecho, pero la operaci\xF3n segu\xEDa adelante. No
+      es solamente en el edificio de C.A.F.E. donde se resuelven los incidentes de cyber."
   IsEndFrame: 0

@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Sprite: {fileID: 21300000, guid: 5f2f4cecea1c9d245afddf27ec7943cc, type: 3}
   TextStatus:
-    Text: "Sobre a mesa, tecnologia e personalidade coexistiam em um laptop vigilante,
-      um ch\xE1 fumegante, rabiscos dispersos e livros de medita\xE7\xE3o. Um pequeno
-      ref\xFAgio onde foco e bem-estar dividiam espa\xE7o no ritmo das decis\xF5es."
+    Text: "Sobre la mesa, tecnolog\xEDa y personalidad coexist\xEDan en una laptop vigilante,
+      un t\xE9 humeante, garabatos dispersos y libros de meditaci\xF3n. Un peque\xF1o
+      refugio donde enfoque y bienestar divid\xEDan espacio al ritmo de las decisiones."
   IsEndFrame: 0

@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Sprite: {fileID: 21300000, guid: 87fa8208932918a4cacf1ce4895ecd74, type: 3}
   TextStatus:
-    Text: "P\xF4steres e figuras de her\xF3is famosos, placas decorativas e livros
-      de inform\xE1tica, um quadro branco rabiscado com fluxogramas. O equil\xEDbrio
-      perfeito entre paix\xE3o e profiss\xE3o."
+    Text: "P\xF3steres y figuras de h\xE9roes famosos, placas decorativas y libros
+      de inform\xE1tica, una pizarra blanca garabateada con diagramas de flujo. El equilibrio
+      perfecto entre pasi\xF3n y profesi\xF3n."
   IsEndFrame: 0

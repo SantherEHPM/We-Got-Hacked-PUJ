@@ -14,6 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Sprite: {fileID: 21300000, guid: eaa3566878750cd4ba947970cedb6f38, type: 3}
   TextStatus:
-    Text: "Com um clique suave, o registro se sela.\L N\xE3o \xE9 apenas um relat\xF3rio,
-      \xE9 um escudo para o futuro."
+    Text: "Con un clic suave, el registro se sella.\L No es solo un informe,
+      es un escudo para el futuro."
   IsEndFrame: 0

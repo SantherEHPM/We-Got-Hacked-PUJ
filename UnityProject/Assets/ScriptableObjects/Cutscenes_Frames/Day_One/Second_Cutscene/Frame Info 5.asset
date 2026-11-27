@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Sprite: {fileID: 21300000, guid: 2ba9507c16f783a4f81af1ff1883750d, type: 3}
   TextStatus:
-    Text: "Um ar de\_autoridade e planejamento meticuloso\_dominava a sala. Tons
-      neutros nas paredes e plantas discretas trazendo vida. Na estante, livros e
-      pr\xEAmios contavam hist\xF3rias das conquistas."
+    Text: "Un aire de\_autoridad y planificaci\xF3n meticulosa\_dominaba la sala. Tonos
+      neutros en las paredes y plantas discretas trayendo vida. En el estante, libros y
+      premios contaban historias de los logros."
   IsEndFrame: 0

@@ -14,5 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Sprite: {fileID: 21300000, guid: 944043a796538664ba57daccdfb69aae, type: 3}
   TextStatus:
-    Text: "A urg\xEAncia se dissipa no ar, o pior j\xE1 passou."
+    Text: "La urgencia se disipa en el aire, lo peor ya pas\xF3."
   IsEndFrame: 0

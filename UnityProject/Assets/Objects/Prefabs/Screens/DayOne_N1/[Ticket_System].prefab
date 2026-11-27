@@ -833,7 +833,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Site atacado<style="RequireCamp"></style>
+  m_text: Sitio atacado<style="RequireCamp"></style>
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 9cc0f8926192f054497c9086591a2141, type: 2}
   m_sharedMaterial: {fileID: 5896909752060814302, guid: 9cc0f8926192f054497c9086591a2141,
@@ -1932,7 +1932,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Geolocaliza\xE7\xE3o:"
+  m_text: "Geolocalizaci\xF3n:"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 9cc0f8926192f054497c9086591a2141, type: 2}
   m_sharedMaterial: {fileID: 5896909752060814302, guid: 9cc0f8926192f054497c9086591a2141,
@@ -3068,7 +3068,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Informa\xE7\xF5es do ataque"
+  m_text: "Informaci\xF3n de ataque"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 9cc0f8926192f054497c9086591a2141, type: 2}
   m_sharedMaterial: {fileID: 5896909752060814302, guid: 9cc0f8926192f054497c9086591a2141,
@@ -16748,7 +16748,7 @@ PrefabInstance:
     - target: {fileID: 263149916136862382, guid: f02a83cf031f9074ab433c777be6b08e,
         type: 3}
       propertyPath: m_text
-      value: Origem do Alerta<style="RequireCamp"></style>
+      value: Origen de Alerta<style="RequireCamp"></style>
       objectReference: {fileID: 0}
     - target: {fileID: 263149916136862382, guid: f02a83cf031f9074ab433c777be6b08e,
         type: 3}
@@ -19743,7 +19743,7 @@ PrefabInstance:
     - target: {fileID: 263149916136862382, guid: f02a83cf031f9074ab433c777be6b08e,
         type: 3}
       propertyPath: m_text
-      value: Data e Hora<style="RequireCamp"></style>
+      value: Fecha y Hora<style="RequireCamp"></style>
       objectReference: {fileID: 0}
     - target: {fileID: 263149916136862382, guid: f02a83cf031f9074ab433c777be6b08e,
         type: 3}
@@ -20318,7 +20318,7 @@ PrefabInstance:
     - target: {fileID: 263149916136862382, guid: f02a83cf031f9074ab433c777be6b08e,
         type: 3}
       propertyPath: m_text
-      value: IP de Origem<style="RequireCamp"></style>
+      value: IP de Origen<style="RequireCamp"></style>
       objectReference: {fileID: 0}
     - target: {fileID: 263149916136862382, guid: f02a83cf031f9074ab433c777be6b08e,
         type: 3}
