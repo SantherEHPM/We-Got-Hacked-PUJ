@@ -23,23 +23,23 @@ MonoBehaviour:
     Profile: {fileID: 21300000, guid: 5b2a06d82861d7a48a992f2e581b08e0, type: 3}
     Name: Gazeta do Cyber
     Email: assinante@gazetadocyber.com
-  Title: "Grupo Hacker Declara Guerra \xE0 Ind\xFAstria de Petr\xF3leo"
-  Content: "<b><sprite index=\"103\">Hacktivismo, Protestos e Dados Vazados<sprite
-    index=\"1500\"></b>\n\nGrupo PetroKillers, conhecido por seu ativismo radical
-    contra gigantes do setor energ\xE9tico, voltou a gerar uma onda de manifesta\xE7\xF5es
-    digitais e f\xEDsicas contra as principais petrol\xEDferas do Brasil. Governos
-    e equipes de ciberseguran\xE7a correm para conter os ataques, e muitos CEOs seguem
-    temendo que seus segredos vazem mais r\xE1pido que o pr\xF3prio petr\xF3leo.
-    <sprite index=\"1460\">\n\n<b>Criado em 2017, em um servidor na Darkord, por
-    jovens que mal sa\xEDam de seus quartos, o coletivo encontrou uma forma de incentivar
-    protestos em capitais e fazer ataques a sistemas de armazenamento de dados corporativos.</b><sprite
-    index=\"888\">\n\n\u201Celes tao te pagando pra fazer essas perguntas ne? ta
-    na cara que vc eh um espiao dos \"capetalistas\"\u201D, \"gazeta do cyber? nunca
-    ouvi falar\", \"tao precisando de mais gente do marketing hein\", declarou um
-    membro an\xF4nimo extremamente chato e insuport\xE1vel do grupo hacker, que se
-    recusou a responder nossas perguntas nas redes sociais. </b><sprite index=\"1273\">\n\n<b><sprite
-    index=\"863\">Suas Not\xEDcias Sempre Quentinhas e Criptografadas<sprite index=\"23\"></b>\n<b>Gazeta
-    do Cyber</b>\n"
+  Title: Grupo Hacker Declara la Guerra a la Industria Petrolera
+  Content: "<b><sprite index=\"103\">Hacktivismo, Protestas y Datos Filtrados<sprite
+    index=\"1500\"></b>\n\nEl grupo PetroKillers, conocido por su activismo radical
+    contra gigantes del sector energ\xE9tico, volvi\xF3 a generar una ola de manifestaciones
+    digitales y f\xEDsicas contra las principales petroleras de Brasil. Gobiernos
+    y equipos de ciberseguridad corren para contener los ataques, y muchos CEO siguen
+    temiendo que sus secretos se filtren m\xE1s r\xE1pido que el propio petr\xF3leo.
+    <sprite index=\"1460\">\n\n<b>Creado en 2017, en un servidor de Darkord, por
+    j\xF3venes que apenas sal\xEDan de sus cuartos, el colectivo encontr\xF3 una
+    forma de incentivar protestas en capitales y realizar ataques a sistemas de almacenamiento
+    de datos corporativos.</b><sprite index=\"888\">\n\n\u201Cte estan pagando para
+    hacer estas preguntas vdd? se nota q eres un espia de los \"capetalistas\"\u201D,
+    \"gaceta del cyber? nunca oi hablar\", \"les hace falta mas gente de marketing
+    eh\", declar\xF3 un miembro an\xF3nimo extremadamente molesto e insoportable
+    del grupo hacker, que se neg\xF3 a responder nuestras preguntas en las redes
+    sociales. </b><sprite index=\"1273\">\n\n<b><sprite index=\"863\">Tus Noticias
+    Siempre Calentitas y Cifradas<sprite index=\"23\"></b>\n<b>Gaceta del Cyber</b>"
   HasResponse: 0
   QuestionText: 
   ConfirmQuestionText: 

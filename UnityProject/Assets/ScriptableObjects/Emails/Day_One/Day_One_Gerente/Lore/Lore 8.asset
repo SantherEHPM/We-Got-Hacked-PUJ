@@ -23,99 +23,100 @@ MonoBehaviour:
     Profile: {fileID: 21300000, guid: 686d8fd053b0bc44783d8244809bd5f3, type: 3}
     Name: Raquel Garcia Hent
     Email: raquel.g.hent@cafesoc.com
-  Title: Nova Mensagem
+  Title: Nuevo Mensaje
   Content: 
   HasResponse: 1
-  QuestionText: "Qual dos respons\xE1veis deve ser notificado acerca da ocorr\xEAncia
-    do ciberataque?"
-  ConfirmQuestionText: "Essa notifica\xE7\xE3o \xE9 realmente a mais adequada para
-    a situa\xE7\xE3o em quest\xE3o?"
-  WrongFeedbackQuestionText: "O tempo \xE9 um recurso escasso e n\xE3o posso me permitir
-    mais atrasos. Preciso ajustar isso, pois est\xE1 inadequado."
+  QuestionText: "\xBFCu\xE1l de los responsables debe ser notificado acerca de la
+    ocurrencia del ciberataque?"
+  ConfirmQuestionText: "\xBFCu\xE1l de los responsables debe ser notificado acerca
+    de la ocurrencia del ciberataque?"
+  WrongFeedbackQuestionText: "El tiempo es un recurso escaso y no puedo permitirme
+    m\xE1s retrasos. Necesito ajustar esto, pues es inadecuado."
   Responses:
-  - TextOption: Notificar Enzo Kaiser
-    EmailTitle: "Notifica\xE7\xE3o para Enzo Kaiser"
-    EmailText: "<b>Prezado Sr. Kaiser Ceolin,</b>\n\nBoa noite, meu nome \xE9 Raquel
-      Garcia Hent, sou a Gerente de Ciberseguran\xE7a da C.A.F.E. Embora ainda n\xE3o
-      tenhamos sido apresentados, considerei prudente contat\xE1-lo diretamente devido
-      \xE0 gravidade da situa\xE7\xE3o.\L\LTentei realizar uma pesquisa pr\xE9via
-      sobre o senhor, por\xE9m constatei que a maioria dos dados recentes foi removida
-      diretamente dos servidores da empresa por um indiv\xEDduo com altura, biometria,
-      fei\xE7\xF5es id\xEAnticas \xE0s suas. Normalmente eu aprofundaria esse tipo
-      de inconsist\xEAncia, mas, no momento, temos quest\xF5es mais urgentes a tratar.\n\nIdentificamos
-      uma viola\xE7\xE3o de seguran\xE7a no site da PetroCais. Uma de suas p\xE1ginas
-      foi alterada por um grupo hacktivista, que inseriu conte\xFAdo n\xE3o autorizado.\n\n<b>N\xE3o
-      sei se esse tipo de ocorr\xEAncia deve ser reportado diretamente ao senhor
-      ou a outro representante da PetroCais, mas, considerando a relev\xE2ncia de
-      seu nome \xE0 frente da empresa, optei por inform\xE1-lo pessoalmente.</b>\L\nDe
-      qualquer forma, nossa equipe j\xE1 est\xE1 atuando para mitigar o incidente
-      e restaurar a integridade da p\xE1gina o mais r\xE1pido poss\xEDvel.\n\n<b>Estamos
-      conduzindo uma an\xE1lise detalhada para identificar a origem do ataque e refor\xE7ar
-      as medidas de seguran\xE7a, garantindo que situa\xE7\xF5es como essa n\xE3o
-      voltem a ocorrer.</b> Trata-se de um trabalho \xE1rduo, que pertence \xE0 trajet\xF3ria
-      profissional que decidi trilhar, degrau por degrau, que culminou na posi\xE7\xE3o
-      que atualmente ocupo. Um percurso consideravelmente distinto daquele de alguns
-      indiv\xEDduos em posi\xE7\xF5es de alta lideran\xE7a, cujas ascens\xF5es possivelmente
-      ocorreram atrav\xE9s do nepotismo e hereditariedade. \n\nManteremos voc\xEA
-      informado sobre o progresso da resolu\xE7\xE3o.\n\n<b>Atenciosamente,</b>\n<b>Raquel
-      Garcia Hent.</b>\n<b>Gerente de Ciberseguran\xE7a - C.A.F.E.</b>"
+  - TextOption: Notificar a Enzo Kaiser
+    EmailTitle: "Notificaci\xF3n para Enzo Kaiser"
+    EmailText: "<b>Estimado Sr. Kaiser Ceolin,</b>\n\nBuenas noches, mi nombre es
+      Raquel Garcia Hent, soy la Gerente de Ciberseguridad de C.A.F.E. Aunque a\xFAn
+      no hemos sido presentados, consider\xE9 prudente contactarlo directamente debido
+      a la gravedad de la situaci\xF3n.\n\nIntent\xE9 realizar una investigaci\xF3n
+      previa sobre usted, pero constat\xE9 que la mayor\xEDa de los datos recientes
+      fueron eliminados directamente de los servidores de la empresa por un individuo
+      con altura, biometr\xEDa y facciones id\xE9nticas a las suyas. Normalmente
+      profundizar\xEDa en este tipo de inconsistencia, pero, por el momento, tenemos
+      asuntos m\xE1s urgentes que atender.\n\nIdentificamos una brecha de seguridad
+      en el sitio web de PetroCais. Una de sus p\xE1ginas fue alterada por un grupo
+      hacktivista, que insert\xF3 contenido no autorizado.\n\n<b>No s\xE9 si este
+      tipo de ocurrencia debe reportarse directamente a usted o a otro representante
+      de PetroCais, pero, considerando la relevancia de su nombre al frente de la
+      empresa, opt\xE9 por informarle personalmente.</b>\n\nDe cualquier forma, nuestro
+      equipo ya est\xE1 actuando para mitigar el incidente y restaurar la integridad
+      de la p\xE1gina lo m\xE1s r\xE1pido posible.\n\n<b>Estamos llevando a cabo
+      un an\xE1lisis detallado para identificar el origen del ataque y reforzar las
+      medidas de seguridad, garantizando que situaciones como esta no vuelvan a ocurrir.</b>
+      Se trata de un trabajo arduo, que pertenece a la trayectoria profesional que
+      decid\xED recorrer, pelda\xF1o a pelda\xF1o, y que culmin\xF3 en el puesto
+      que actualmente ocupo. Un recorrido considerablemente distinto al de algunos
+      individuos en puestos de alto liderazgo, cuyos ascensos posiblemente ocurrieron
+      a trav\xE9s del nepotismo y la herencia. \n\nLo mantendremos informado sobre
+      el progreso de la resoluci\xF3n.\n\n<b>Atentamente,</b>\n<b>Raquel Garcia Hent.</b>\n<b>Gerente
+      de Ciberseguridad - C.A.F.E.</b>"
     NewReceiver: enzo.kaiser.ceo@petrocais.com
     HasSpecificReceiver: 1
     IsCorrectAnswer: 0
-  - TextOption: Notificar Gustavo Teodoro
-    EmailTitle: "Notifica\xE7\xE3o para Gustavo Teodoro"
-    EmailText: "<b>Prezado Sr. Teodoro In\xE1cio,</b>\n\nBoa noite, meu nome \xE9
-      Raquel Garcia Hent, sou a Gerente de Ciberseguran\xE7a da C.A.F.E. Embora ainda
-      n\xE3o tenhamos sido apresentados, fui informada de que o senhor \xE9 o respons\xE1vel
-      t\xE9cnico de plant\xE3o neste turno.\n\nConstatei que o senhor apresenta um
-      h\xE1bito recorrente de consumo de bebidas alco\xF3licas fora do expediente
-      e demonstra rea\xE7\xF5es evidentes de desconforto g\xE1strico sempre que precisa
-      interagir com a representante do setor de Recursos Humanos, aparentemente motivadas,
-      conforme palavras atribu\xEDdas ao senhor: \u201CPorque at\xE9 na segunda de
-      manh\xE3 ela t\xE1 com aquele maldito sorriso gigante na cara!\u201D.\n\nN\xE3o
-      identifiquei relev\xE2ncia pr\xE1tica imediata dessas informa\xE7\xF5es para
-      a nossa comunica\xE7\xE3o, mas considerei adequado registr\xE1-las para seu
-      conhecimento.\L\LO motivo de meu contato \xE9 para inform\xE1-lo que identificamos
-      uma viola\xE7\xE3o de seguran\xE7a no website da PetroCais. Uma de suas p\xE1ginas
-      foi alterada por um grupo de hacktivistas, que inseriu conte\xFAdo n\xE3o autorizado.\n\n<b>Como
-      o senhor est\xE1 acompanhando o plant\xE3o noturno e possui conhecimento t\xE9cnico
-      na \xE1rea, considerei adequado contat\xE1-lo diretamente para garantir uma
-      resposta r\xE1pida \xE0 situa\xE7\xE3o.</b>\n\nNossa equipe j\xE1 est\xE1 atuando
-      para mitigar o incidente e restaurar a integridade da p\xE1gina o mais r\xE1pido
-      poss\xEDvel.\n\n<b>Estamos conduzindo uma an\xE1lise detalhada para identificar
-      a origem do ataque e refor\xE7ar as medidas de seguran\xE7a, garantindo que
-      situa\xE7\xF5es como essa n\xE3o voltem a ocorrer.</b> A prioridade \xE9 evitar
-      que o grupo hacktivista altere outras p\xE1ginas e divulgue informa\xE7\xF5es
-      sens\xEDveis da empresa, que certamente se tratam de alega\xE7\xF5es infundadas
-      e n\xE3o verificadas... Conforme nossos protocolos de comunica\xE7\xE3o determinam
-      que sejam descritas.\n\nManteremos voc\xEA informado sobre o progresso da resolu\xE7\xE3o.\n\n<b>Atenciosamente,</b>\n<b>Raquel
-      Garcia Hent.</b>\n<b>Gerente de Ciberseguran\xE7a - C.A.F.E.</b>"
+  - TextOption: Notificar a Gustavo Teodoro
+    EmailTitle: "Notificaci\xF3n para Gustavo Teodoro"
+    EmailText: "<b>Estimado Sr. Teodoro In\xE1cio,</b>\n\nBuenas noches, mi nombre
+      es Raquel Garcia Hent, soy la Gerente de Ciberseguridad de C.A.F.E. Aunque
+      a\xFAn no hemos sido presentados, fui informada de que usted es el responsable
+      t\xE9cnico de guardia en este turno.\n\nConstat\xE9 que usted presenta un h\xE1bito
+      recurrente de consumo de bebidas alcoh\xF3licas fuera del horario laboral y
+      demuestra reacciones evidentes de malestar g\xE1strico cada vez que necesita
+      interactuar con la representante del \xE1rea de Recursos Humanos, aparentemente
+      motivadas, seg\xFAn palabras atribuidas a usted: \u201C\xA1Porque hasta el
+      lunes por la ma\xF1ana tiene esa maldita sonrisa gigante en la cara!\u201D.\n\nNo
+      identifiqu\xE9 relevancia pr\xE1ctica inmediata de esta informaci\xF3n para
+      nuestra comunicaci\xF3n, pero consider\xE9 adecuado registrarla para su conocimiento.\n\nEl
+      motivo de mi contacto es informarle que identificamos una brecha de seguridad
+      en el sitio web de PetroCais. Una de sus p\xE1ginas fue alterada por un grupo
+      de hacktivistas, que insert\xF3 contenido no autorizado.\n\n<b>Como usted est\xE1
+      cubriendo el turno nocturno y posee conocimientos t\xE9cnicos en el \xE1rea,
+      consider\xE9 adecuado contactarlo directamente para garantizar una respuesta
+      r\xE1pida a la situaci\xF3n.</b>\n\nNuestro equipo ya est\xE1 actuando para
+      mitigar el incidente y restaurar la integridad de la p\xE1gina lo m\xE1s r\xE1pido
+      posible.\n\n<b>Estamos llevando a cabo un an\xE1lisis detallado para identificar
+      el origen del ataque y reforzar las medidas de seguridad, garantizando que
+      situaciones como esta no vuelvan a ocurrir.</b> La prioridad es evitar que
+      el grupo hacktivista altere otras p\xE1ginas y divulgue informaci\xF3n sensible
+      de la empresa, que ciertamente se trata de afirmaciones infundadas y no verificadas...
+      Conforme nuestros protocolos de comunicaci\xF3n determinan que sean descritas.\n\nLo
+      mantendremos informado sobre el progreso de la resoluci\xF3n.\n\n<b>Atentamente,</b>\n<b>Raquel
+      Garcia Hent.</b>\n<b>Gerente de Ciberseguridad - C.A.F.E.</b>"
     NewReceiver: gustavo.t.i@petrocais.com
     HasSpecificReceiver: 1
     IsCorrectAnswer: 1
-  - TextOption: Notificar Jorge Hent
-    EmailTitle: "Notifica\xE7\xE3o para Jorge Hent"
-    EmailText: "<b>Ol\xE1, irm\xE3o.</b>\n\nSou eu, Raquel. Reconhe\xE7o que esta
-      mensagem pode causar estranhamento ap\xF3s tantos anos sem contato. Caso n\xE3o
-      seja de seu conhecimento, atualmente ocupo o cargo de Gerente de Ciberseguran\xE7a
-      da C.A.F.E., sendo respons\xE1vel direta pela prote\xE7\xE3o dos ativos digitais
-      da PetroCais.\n\nIdentificamos uma viola\xE7\xE3o de seguran\xE7a no site da
-      petrol\xEDfera. Uma de suas p\xE1ginas foi alterada por um grupo hacktivista,
-      que inseriu conte\xFAdo n\xE3o autorizado.\n\n<b>Apesar de seu hor\xE1rio de
-      trabalho pertencer a um turno diferente, ainda assim considerei notific\xE1-lo,
-      j\xE1 que sua fun\xE7\xE3o abrange diversos setores da empresa.</b>\n\nReconhe\xE7o
-      que o que estou prestes a comunicar foge dos protocolos usuais. Ainda assim,
-      preciso tirar isso de meu peito. Quero que tenha ci\xEAncia de que minha mem\xF3ria
-      \xE9 precisa. N\xE3o esqueci o que aconteceu. Recordo-me dela diariamente...
-      de sua voz, de quando ela cantava para mim. Cicatrizes podem se fechar com
-      o tempo, por\xE9m o que voc\xEA deixou foi uma fratura exposta na minha vida.
-      Trata-se de algo que n\xE3o tem como curar. Algo que n\xE3o pode ser perdoado.
-      Nunca.\n\n<b>De qualquer forma, de volta ao foco principal, estamos conduzindo
-      uma an\xE1lise detalhada para identificar a origem do ataque e refor\xE7ar
-      as medidas de seguran\xE7a, garantindo que situa\xE7\xF5es como essa n\xE3o
-      voltem a ocorrer.</b>\n\nManteremos voc\xEA informado sobre o progresso da
-      resolu\xE7\xE3o.\n\nN\xE3o por voc\xEA, mas pelo trabalho que preciso cumprir.\n\n<b>Raquel
-      Garcia Hent.</b>\n<b>Gerente de Ciberseguran\xE7a - C.A.F.E.</b>"
+  - TextOption: Notificar a Jorge Hent
+    EmailTitle: "Notificaci\xF3n para Jorge Hent"
+    EmailText: "<b>Hola, hermano.</b>\n\nSoy yo, Raquel. Reconozco que este mensaje
+      puede causar extra\xF1eza despu\xE9s de tantos a\xF1os sin contacto. En caso
+      de que no sea de tu conocimiento, actualmente ocupo el puesto de Gerente de
+      Ciberseguridad de C.A.F.E., siendo responsable directa de la protecci\xF3n
+      de los activos digitales de PetroCais.\n\nIdentificamos una brecha de seguridad
+      en el sitio web de la petrolera. Una de sus p\xE1ginas fue alterada por un
+      grupo hacktivista, que insert\xF3 contenido no autorizado.\n\n<b>A pesar de
+      que tu horario de trabajo pertenece a un turno diferente, aun as\xED consider\xE9
+      notificarte, ya que tu funci\xF3n abarca diversos sectores de la empresa.</b>\n\nReconozco
+      que lo que estoy a punto de comunicar se sale de los protocolos habituales.
+      Aun as\xED, necesito sacarlo de mi pecho. Quiero que tengas presente que mi
+      memoria es precisa. No he olvidado lo que pas\xF3. La recuerdo a diario...
+      su voz, cuando me cantaba. Las cicatrices pueden cerrarse con el tiempo, pero
+      lo que t\xFA dejaste fue una fractura expuesta en mi vida. Se trata de algo
+      que no tiene c\xF3mo curarse. Algo que no puede perdonarse. Nunca.\n\n<b>De
+      cualquier forma, volviendo al foco principal, estamos llevando a cabo un an\xE1lisis
+      detallado para identificar el origen del ataque y reforzar las medidas de seguridad,
+      garantizando que situaciones como esta no vuelvan a ocurrir.</b>\n\nTe mantendremos
+      informado sobre el progreso de la resoluci\xF3n.\n\nNo por ti, sino por el
+      trabajo que debo cumplir.\n\n<b>Raquel Garcia Hent.</b>\n<b>Gerente de Ciberseguridad
+      - C.A.F.E.</b>"
     NewReceiver: jorge.hent.geral@petrocais.com
     HasSpecificReceiver: 1
     IsCorrectAnswer: 0

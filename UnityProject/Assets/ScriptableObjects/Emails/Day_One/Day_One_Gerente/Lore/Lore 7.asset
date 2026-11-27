@@ -23,29 +23,29 @@ MonoBehaviour:
     Profile: {fileID: 21300000, guid: 81c44dbdac0648642abab38fcbb20b8d, type: 3}
     Name: Gerente de RH | C.A.F.E.
     Email: rebeca.hernandes.rh@cafesoc.com
-  Title: "Sua Equipe est\xE1 Pronta para Brilhar!"
-  Content: "<b>Uma bel\xEDssima noite para voc\xEA, miga!</b>\n\nEspero que esteja
-    super bem! Quero te contar um pouquinho sobre a equipe maravilhosa que estar\xE1
-    ao seu lado. Tenho certeza de que voc\xEAs v\xE3o formar um time badalad\xEDssimo!
-    <sprite index=\"446\">\n\n<b>Tiago Nogueira Vatto \u2013 N\xEDvel 1</b>\LTiti
-    \xE9 o nosso estagi\xE1rio premium! <sprite index=\"406\"> Ele est\xE1 sempre
-    em busca de aprender coisas novas e \xE9 muito engra\xE7ado! S\xE9rio, voc\xEA
-    vai se divertir horrores conversando com ele. Sua idade \xE9 baixa, mas seus
-    sonhos s\xE3o enormes! Tudo que ele quer \xE9 fazer diferen\xE7a algum dia no
-    mundo! <sprite index=\"786\">\n\n<b>Rafael Medina Oliveira \u2013 N\xEDvel 2</b>\LO
-    Rafa \xE9 aquele perfeccionista que todos amam ter na equipe! Ele \xE9 muito
-    met\xF3dico e super eficiente, sempre buscando a melhor estrat\xE9gia para resolver
-    qualquer situa\xE7\xE3o. \xC0s vezes, ele pode viajar um pouco na maionese, j\xE1
-    que ele v\xEA o mundo como se fosse uma grande novela de \xE9poca de baixo or\xE7amento,
-    mas voc\xEAs v\xE3o se dar bem! <sprite index=\"387\">\n\n<b>Eduardo Pontes Rodrigues
-    \u2013 N\xEDvel 3</b>\LO Edu \xE9 o nosso Sherlock Pontes! <sprite index=\"105\"> 
-    Ele \xE9 um \xF3timo detetive, especialista em True Crime digital! Mesmo sob
-    press\xE3o, ele continua calmo e confiante. No entanto, ele \xE9 meio fechad\xE3o
-    e n\xE3o conversa muito, a comunica\xE7\xE3o com ele pode ser meio complicada.
-    <sprite index=\"747\">\n\nJuro! Tenho certeza de que voc\xEA vai ajudar cada
-    um dos meninos a crescer ainda mais e ser\xE1 uma l\xEDder incr\xEDvel para o
-    time! <sprite index=\"333\">\n\nSe cuida, diva! Precisando, s\xF3 me ligar! <sprite
-    index=\"404\">\n\n<b>Gratid\xE3o!</b>\L<b>Rebeca Hernandes do RH!</b>"
+  Title: "\xA1Tu Equipo est\xE1 Listo para Brillar!"
+  Content: "<b>\xA1Una bell\xEDsima noche para ti, amiga!</b>\n\n\xA1Espero que est\xE9s
+    s\xFAper bien! Quiero contarte un poquito sobre el maravilloso equipo que estar\xE1
+    a tu lado. \xA1Estoy segura de que van a formar un equipo de lo m\xE1s top! <sprite
+    index=\"446\">\n\n<b>Tiago Nogueira Vatto \u2013 Nivel 1</b>\n\xA1Titi es nuestro
+    pasante premium! <sprite index=\"406\"> \xA1Siempre busca aprender cosas nuevas
+    y es muy gracioso! En serio, te vas a divertir much\xEDsimo hablando con \xE9l.
+    \xA1Es muy joven, pero sus sue\xF1os son enormes! \xA1Todo lo que quiere es marcar
+    la diferencia alg\xFAn d\xEDa en el mundo! <sprite index=\"786\">\n\n<b>Rafael
+    Medina Oliveira \u2013 Nivel 2</b>\n\xA1Rafa es ese perfeccionista que todos
+    aman tener en el equipo! Es muy met\xF3dico y s\xFAper eficiente, siempre buscando
+    la mejor estrategia para resolver cualquier situaci\xF3n. A veces se le va un
+    poco la onda, ya que ve el mundo como si fuera una gran telenovela de \xE9poca
+    de bajo presupuesto, \xA1pero se van a llevar bien! <sprite index=\"387\">\n\n<b>Eduardo
+    Pontes Rodrigues \u2013 Nivel 3</b>\n\xA1Edu es nuestro Sherlock Pontes! <sprite
+    index=\"105\"> \xA1Es un gran detective, especialista en True Crime digital!
+    Incluso bajo presi\xF3n, se mantiene calmado y confiado. Sin embargo, es medio
+    reservado y no habla mucho; la comunicaci\xF3n con \xE9l puede ser un poco complicada.
+    <sprite index=\"747\">\n\n\xA1Te lo juro! \xA1Estoy segura de que ayudar\xE1s
+    a cada uno de los chicos a crecer a\xFAn m\xE1s y ser\xE1s una l\xEDder incre\xEDble
+    para el equipo! <sprite index=\"333\">\n\n\xA1Cu\xEDdate, diva! \xA1Si necesitas
+    algo, solo ll\xE1mame! <sprite index=\"404\">\n\n<b>\xA1Gratitud!</b>\n<b>\xA1Rebeca
+    Hernandes de RR. HH.!</b>"
   HasResponse: 0
   QuestionText: Sobre o que eu devo escrever mesmo?
   ConfirmQuestionText: 

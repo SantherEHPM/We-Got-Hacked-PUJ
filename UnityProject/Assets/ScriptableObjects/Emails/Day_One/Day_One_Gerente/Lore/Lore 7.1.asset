@@ -23,18 +23,18 @@ MonoBehaviour:
     Profile: {fileID: 21300000, guid: 81c44dbdac0648642abab38fcbb20b8d, type: 3}
     Name: Gerente de RH | C.A.F.E.
     Email: rebeca.hernandes.rh@cafesoc.com
-  Title: A Maravilhosa Lista de Contatos!
-  Content: "<b>Uma bel\xEDssima noite para voc\xEA, miga!</b>\n\nEspero que esteja
-    tudo mara por a\xED! <sprite index=\"446\">\n\nPassando rapidinho para lembrar
-    de um detalhe super importante para voc\xEA, querida!\n\n<b>A nossa deslumbrante
-    Lista de Contatos da C.A.F.E., que est\xE1 aberta no seu navegador! <sprite index=\"1580\">
-    L\xE1 voc\xEA vai encontrar tudinho! O nome de toda a turma da C.A.F.E. e das
-    nossas empresas amigas. T\xE1 completinha, com as fun\xE7\xF5es, turnos e contatos!
-    <sprite index=\"867\"></b>\n\nEssa est\xE1 sempre atualizada e existe para te
-    dar aquela for\xE7a sempre que precisar informar, pedir algo ou quando quiser
-    fofocar com algu\xE9m, hehe! <sprite index=\"978\">\n\nSe cuida, diva! Precisando,
-    s\xF3 me ligar! <sprite index=\"404\">\n\n<b>Gratid\xE3o!</b>\L<b>Rebeca Hernandes
-    do RH!</b>"
+  Title: "\xA1La Maravillosa Lista de Contactos!"
+  Content: "<b>\xA1Una bell\xEDsima noche para ti, amiga!</b>\n\n\xA1Espero que est\xE9
+    todo de maravilla por ah\xED! <sprite index=\"446\">\n\n\xA1Pasando rapidito
+    para recordarte un detalle s\xFAper importante, querida!\n\n<b>\xA1Nuestra deslumbrante
+    Lista de Contactos de C.A.F.E., que est\xE1 abierta en tu navegador! <sprite
+    index=\"1580\"> \xA1Ah\xED vas a encontrar de todo! El nombre de toda la pandilla
+    de C.A.F.E. y de nuestras empresas amigas. \xA1Est\xE1 complet\xEDsima, con sus
+    funciones, turnos y contactos! <sprite index=\"867\"></b>\n\n\xA1Siempre est\xE1
+    actualizada y existe para echarte una mano cada vez que necesites informar algo,
+    pedir algo o cuando quieras chismear con alguien, jeje! <sprite index=\"978\">\n\n\xA1Cu\xEDdate,
+    diva! \xA1Si necesitas algo, solo ll\xE1mame! <sprite index=\"404\">\n\n<b>\xA1Gratitud!</b>\n<b>\xA1Rebeca
+    Hernandes de RR. HH.!</b>"
   HasResponse: 0
   QuestionText: Sobre o que eu devo escrever mesmo?
   ConfirmQuestionText: 

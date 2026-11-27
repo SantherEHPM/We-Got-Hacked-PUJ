@@ -23,23 +23,24 @@ MonoBehaviour:
     Profile: {fileID: 21300000, guid: 5b2a06d82861d7a48a992f2e581b08e0, type: 3}
     Name: Gazeta do Cyber
     Email: assinante@gazetadocyber.com
-  Title: "Empresa Cria o Primeiro Petr\xF3leo de Dinossauro do Mundo"
-  Content: "<b><sprite index=\"1273\">F\xF3sseis, Dinossauros e Combust\xEDveis<sprite
-    index=\"620\"></b>\n\nPor muito tempo, acreditou-se que o petr\xF3leo vinha de
-    dinossauros fossilizados, mas a verdade \xE9 que ele se forma a partir de micro-organismos
-    marinhos acumulados ao longo de milh\xF5es de anos. <sprite index=\"1236\">\n\n<b>\u2063S\xF3
-    que a FossilDrops cansou de se sustentar s\xF3 com fatos e decidiu transformar
-    o mito em realidade ao criar o primeiro petr\xF3leo feito de dinossauros reais!</b>
-    Usando t\xE9cnicas avan\xE7adas com f\xF3sseis aut\xEAnticos s\xF3 dos dinos
-    mais maneiros, como espinossauros, velociraptores e tiranossauros! <sprite index=\"1186\">\n\nEnquanto
-    a empresa comemora essa inova\xE7\xE3o, cientistas e ambientalistas ficam com
-    um p\xE9 atr\xE1s. Ser\xE1 poss\xEDvel manter um suprimento constante sem comprometer
-    a hist\xF3ria natural? <sprite index=\"1137\">\n\n\"As pessoas sempre acharam
-    que o petr\xF3leo era feito de dinossauros\u2026 E agora ele realmente \xE9!
-    Que se danem os ambientalistas. O combust\xEDvel \xE9 um sucesso e o povo quer
-    mais!\", soltou Tiana Isaura Reis, CEO da FossilDrops. <sprite index=\"1389\"\n\n<b><sprite
-    index=\"863\">Suas Not\xEDcias Sempre Quentinhas e Criptografadas<sprite index=\"23\"></b>\n<b>Gazeta
-    do Cyber</b>\n"
+  Title: "Empresa Crea el Primer Petr\xF3leo de Dinosaurio del Mundo"
+  Content: "<b><sprite index=\"1273\">F\xF3siles, Dinosaurios y Combustibles<sprite
+    index=\"620\"></b>\n\nDurante mucho tiempo se crey\xF3 que el petr\xF3leo proven\xEDa
+    de dinosaurios fosilizados, pero la verdad es que se forma a partir de microorganismos
+    marinos acumulados a lo largo de millones de a\xF1os. <sprite index=\"1236\">\n\n<b>\u2063\xA1Pero
+    FossilDrops se cans\xF3 de sostenerse solo con hechos y decidi\xF3 convertir
+    el mito en realidad al crear el primer petr\xF3leo hecho de dinosaurios reales!</b>
+    \xA1Usando t\xE9cnicas avanzadas con f\xF3siles aut\xE9nticos solo de los dinos
+    m\xE1s geniales, como espinosaurios, velocirraptores y tiranosaurios! <sprite
+    index=\"1186\">\n\nMientras la empresa celebra esta innovaci\xF3n, cient\xEDficos
+    y ambientalistas se quedan con la mosca detr\xE1s de la oreja. \xBFSer\xE1 posible
+    mantener un suministro constante sin comprometer la historia natural? <sprite
+    index=\"1137\">\n\n\"La gente siempre pens\xF3 que el petr\xF3leo estaba hecho
+    de dinosaurios\u2026 \xA1Y ahora realmente lo est\xE1! Que se fastidien los ambientalistas.
+    \xA1El combustible es un \xE9xito y la gente quiere m\xE1s!\", solt\xF3 Tiana
+    Isaura Reis, CEO de FossilDrops. <sprite index=\"1389\"\n\n<b><sprite index=\"863\">Tus
+    Noticias Siempre Calentitas y Cifradas<sprite index=\"23\"></b>\n<b>Gaceta del
+    Cyber</b>"
   HasResponse: 0
   QuestionText: 
   ConfirmQuestionText: 
